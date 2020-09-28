@@ -41,3 +41,4 @@ sudo ./codesend *control_code* pulselength 174 protocol 1
 
 Thanks to https://github.com/tureq80/arduino-UNO-or-Raspberry-PI-RF-433Mhz-ORNO-OR-GB-405/wiki for guidance. <br>
 For further details check over there.
+As of 9/2020
