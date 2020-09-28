@@ -8,6 +8,10 @@ example: <br>
 DIP-SW | PLUG |ON OFF=[10]<br>
 You have to open your remote and check the DIP-Switch <br> GND=0 VCC=F
 and convert TRIBIT-Code to binary and then to decimal
+### TRIBIT
+0=00<br>
+1=11<br>
+F=01
 
 * ### A: 
 [FFF01]<br>
