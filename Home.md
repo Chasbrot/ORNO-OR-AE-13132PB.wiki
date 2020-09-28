@@ -1,4 +1,4 @@
-# Welcome to the ORNO-OR-AE-13132PB wiki!
+# Welcome to the ORNO-OR-AE-13132PB codes!
 
 ![ORNO power strip image](https://www.orno.pl//files.orno.pl/ean_foto/ORAE13132_5902560328660/ORAE13132_5902560328660_2D_0003_small.png)
 
@@ -7,11 +7,11 @@ example: <br>
 [000FF][FFF01][01] <br>
 DIP-SW | PLUG |ON OFF=[10]<br>
 You have to open your remote and check the DIP-Switch <br> GND=0 VCC=F
-and convert via TRIBIT-Code to binary and then to decimal
+and convert TRIBIT-Code to binary and then to decimal
 
 * ### A: 
 [FFF01]<br>
-ON: 87347  
+ON: 87347
 OFF: 87356
 * ### B: 
 [FFF10]<br>
@@ -30,14 +30,14 @@ OFF: 89356
 ON: 95491
 OFF: 95500
 
-### Pulselength: 174 microseconds
-### Protocol: 1
+Pulselength: 174 microseconds <br>
+Protocol: 1
 
 ## Usage: 
-Use the 433Util library from rc-switch for RPi or Arduino.
+Use the 433Util library from rc-switch for RPi or Arduino.<br>
 Example tutorial: https://tutorials-raspberrypi.de/raspberry-pi-funksteckdosen-433-mhz-steuern/
 
 sudo ./codesend *control_code* pulselength 174 protocol 1
 
-Thanks to https://github.com/tureq80/arduino-UNO-or-Raspberry-PI-RF-433Mhz-ORNO-OR-GB-405/wiki initial guidance.
+Thanks to https://github.com/tureq80/arduino-UNO-or-Raspberry-PI-RF-433Mhz-ORNO-OR-GB-405/wiki for guidance. <br>
 For further details check over there.
